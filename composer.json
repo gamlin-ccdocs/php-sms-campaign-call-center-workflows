@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/sms-campaign-call-center-workflows",
+    "description": "SMS Campaign Integration for Call Centers: 10DLC Registration, Dialer Workflows, and Cadences That Convert",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "sms",
+        "campaign",
+        "call",
+        "center",
+        "workflows"
+    ],
+    "homepage": "https://vicistack.com/blog/sms-campaign-call-center-workflows/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\SmsCampaignCallCenterWorkflows\\": "src/"
+        }
+    }
+}
